@@ -1,0 +1,24 @@
+# Secrets - never commit real passwords
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data dumps (data lives in PostgreSQL, not the repo)
+data/
+*.csv
+
+# Power BI temp/lock files (the .pbix itself IS committed)
+~$*.pbix
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
